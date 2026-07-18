@@ -1,8 +1,10 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
+import { cloudflare } from "@cloudflare/vite-plugin";
+
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react(), cloudflare()],
   server: {
     // Bind IPv4 loopback so `localhost:5173` resolves regardless of whether
     // the OS maps `localhost` to 127.0.0.1 (IPv4) or ::1 (IPv6). Without
