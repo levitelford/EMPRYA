@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Generated render artifacts written next to the shoot scripts
+scripts/*.png
+
+# Per-user local editor config (machine-specific paths)
+.claude/settings.local.json
+
+# OS / logs
+.DS_Store
+*.log
